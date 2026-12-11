@@ -56,7 +56,7 @@ const state = {
   assessments: [],
   roster: [],
   rosterClassId: "",
-  settings: { schoolName: "EduCloud School", timeZone: "UTC" },
+  settings: { schoolName: "Ratanak Secondary School", timeZone: "UTC" },
   reportRows: [],
   selectedClassId: "",
   attendanceDate: localDateValue(),

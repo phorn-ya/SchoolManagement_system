@@ -12,7 +12,7 @@ public static class DbSeeder
         {
             var admin = new AppUser
             {
-                FullName = "System Administrator",
+                FullName = "Administrator",
                 Email = "admin@school.com",
                 Role = "Admin"
             };
