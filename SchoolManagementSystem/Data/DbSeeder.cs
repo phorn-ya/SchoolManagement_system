@@ -13,23 +13,14 @@ public static class DbSeeder
             var admin = new AppUser
             {
                 FullName = "System Administrator",
-                Email = "admin@school.local",
+                Email = "admin@school.com",
                 Role = "Admin"
             };
 
             admin.PasswordHash = new PasswordHasher<AppUser>()
-                .HashPassword(admin, "ChangeMe123!");
+                .HashPassword(admin, "@dmin2026");
 
             db.Users.Add(admin);
-            await db.SaveChangesAsync();
-        }
-
-        if (!await db.Courses.AnyAsync())
-        {
-            db.Courses.AddRange(
-                new Course { CourseCode = "MATH-101", Name = "Mathematics", Description = "Foundational mathematics", Credits = 3 },
-                new Course { CourseCode = "ENG-101", Name = "English", Description = "English language", Credits = 3 }
-            );
             await db.SaveChangesAsync();
         }
 
